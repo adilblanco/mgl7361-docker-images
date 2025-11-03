@@ -1,0 +1,12 @@
+version: '3'
+
+services:
+  cycling-network:
+    build:
+      context: ./cycling-network-img
+    image: mgl7361/cycling-network-img:${IMAGE_TAG}
+
+  large-parks-and-public-spaces:
+    build:
+      context: ./large-parks-and-public-spaces-img
+    image: mgl7361/large-parks-and-public-spaces-img:${IMAGE_TAG}
